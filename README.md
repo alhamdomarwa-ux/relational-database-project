@@ -1,31 +1,34 @@
-
-# Relational Database Project
-
 # Online Shop Management System
 
-## Project Overview
-
-A personal database project applying concepts from my
+Personal database project applying concepts from my
 Business Informatics studies at Hochschule Niederrhein.
-
-The project focuses on managing customers, products,
-orders and sales data for a fictional online shop.
 
 ## Technologies
 
 - SQL
+- SQLite
 - Relational Database Modeling
-- Entity-Relationship Modeling
 
-## Planned Features
+## Features
 
-- Customer and product management
-- Order and inventory management
+- Customer, product and order management
 - Primary and foreign keys
-- Database normalization
-- SQL queries for business analysis
-- Views for sales reporting
+- 1:n and n:m relationships
+- Revenue, inventory and customer analysis
 
-## Project Status
+## ER Diagram
 
-In Progress
+![ER Diagram](ER-Diagramm.jpg)
+
+## Usage
+
+Enable foreign keys in SQLite:
+PRAGMA foreign_keys = ON;
+
+Execute the files in this order:
+
+1. schema.sql
+2. sample-data.sql
+3. queries.sql
+
+All sample data is fictional.
