@@ -1,42 +1,31 @@
 
 # Relational Database Project
 
+# Online Shop Management System
+
 ## Project Overview
 
-Academic project developed as part of my Business Informatics studies at Hochschule Niederrhein.
+A personal database project applying concepts from my
+Business Informatics studies at Hochschule Niederrhein.
 
-The project focuses on relational database design, data management and SQL queries.
+The project focuses on managing customers, products,
+orders and sales data for a fictional online shop.
 
-## Project Objectives
-
-- Design a relational database
-- Apply database normalization
-- Develop SQL queries
-- Implement database management logic
-- Ensure data consistency and integrity
-
-## Technologies & Tools
+## Technologies
 
 - SQL
-- Microsoft Access
 - Relational Database Modeling
+- Entity-Relationship Modeling
 
-## Project Documentation
+## Planned Features
 
-The documentation will be extended with:
-
-- Entity-Relationship Diagram (ERD)
-- Database structure
-- SQL queries
-- Screenshots and results
-- Lessons learned
+- Customer and product management
+- Order and inventory management
+- Primary and foreign keys
+- Database normalization
+- SQL queries for business analysis
+- Views for sales reporting
 
 ## Project Status
 
 In Progress
-
-## Author
-
-Marwa Alhamdo
-Business Informatics Student
-Hochschule Niederrhein
